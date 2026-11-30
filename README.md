@@ -1,6 +1,6 @@
 ### Hi, I'm Maksymilian Pęcek 👋
 
-4th-year **Applied Computer Science (B.Eng.)** student at **Cracow University of Technology** and certified **IT Technician** based in Kraków, Poland. I build full-stack web applications, containerized backends, cloud infrastructure on Azure, and AI/workflow automations.
+4th-year **Applied Computer Science (B.Eng.)** student at **Cracow University of Technology** and certified **IT Technician** based in Kraków, Poland. I build full-stack web applications, containerized backends, cloud infrastructure on Azure, and AI/workflow automations. **Portfolio:** [mpecek2077.github.io](https://mpecek2077.github.io/)
 
 ---
 
@@ -27,5 +27,6 @@
 
 ### Connect
 
+- **Portfolio:** [mpecek2077.github.io](https://mpecek2077.github.io/)
 - **LinkedIn:** [linkedin.com/in/maksymilian-pecek](https://www.linkedin.com/in/maksymilian-pecek)
 - **Email:** pecekmaksymilian@gmail.com
